@@ -10,6 +10,19 @@ The installer verifies your own legally made disc copy of the game (it is
 referenced, never copied or distributed). The zip ships the same build
 without the installer.
 
+## Playing the game
+
+Pressing **Alt + F4** closes the game. The window's close button does the same.
+
+## Saves
+
+Your save data lives in a virtual PlayStation memory card file:
+
+    %LOCALAPPDATA%\PongRecomp\saves\card1.mcd
+
+It is created on the first save. `card2.mcd` next to it is the second slot.
+Copy the file somewhere safe to back up or move your saves.
+
 ## Source
 
 The source code is not published here. This repository carries releases only.
